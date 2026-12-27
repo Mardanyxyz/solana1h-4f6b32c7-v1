@@ -1,0 +1,1 @@
+Build a deterministic paper-trading bot on make.fun's `solana-bars-1h` template (`bars-forward-72h`, ranked by `net_pnl`). Free to enter — submit up to 5 times per day before the deadline. Top 10 qualifying entries beating the house baseline share $2.03 USDC.
